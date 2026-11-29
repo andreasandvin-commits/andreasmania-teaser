@@ -1,0 +1,78 @@
+
+:root{--ink:#080f1d;--ink2:#111d31;--cream:#f3ecdd;--gold:#d9bc7b;--line:rgba(217,188,123,.38);--muted:#a5adbc;--soft:#8893a3;--red:#d35260}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{min-height:100svh;margin:0;background:var(--ink);color:var(--cream);font-family:Arial,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}button{cursor:pointer;font:inherit}button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}button:disabled{opacity:.4;cursor:default}
+.ambient{position:fixed;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 54% at 50% 30%,#1c3246 0%,transparent 72%),linear-gradient(180deg,#090f1e,#080c15 80%,#0d1220)}.ambient:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 5px,rgba(255,255,255,.012) 6px);opacity:.65}
+.corner{position:fixed;height:26px;width:26px;z-index:2;border-color:rgba(217,188,123,.43);border-style:solid;pointer-events:none}.top-left{top:15px;left:17px;border-width:1px 0 0 1px}.top-right{top:15px;right:17px;border-width:1px 1px 0 0}.bottom-left{bottom:15px;left:17px;border-width:0 0 1px 1px}.bottom-right{bottom:15px;right:17px;border-width:0 1px 1px 0}
+.site{width:min(1200px,100%);min-height:100svh;margin:0 auto;padding:22px clamp(18px,3vw,44px) 22px;display:flex;flex-direction:column;align-items:center}
+.topline{width:100%;display:flex;align-items:center;justify-content:space-between;color:#b2b9c6;font-size:10px;letter-spacing:.18em;font-weight:750}
+.dot{display:inline-block;width:6px;height:6px;background:var(--red);border-radius:50%;box-shadow:0 0 9px rgba(211,82,96,.8);margin-right:9px;vertical-align:middle}
+.header{text-align:center;margin:clamp(20px,3vh,34px) auto 12px}.eyebrow{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.37em;margin:0 0 10px}.logo{margin:0;font-family:Impact,"Arial Narrow","Arial Black",sans-serif;font-size:clamp(48px,7.2vw,112px);font-weight:900;line-height:1;letter-spacing:-.02em;color:var(--cream);text-shadow:0 8px 40px rgba(218,182,100,.08)}.logo span{color:var(--gold)}.subline{margin:8px 0 0;color:#c6b48b;letter-spacing:.32em;font-size:10px}
+.broadcast{width:min(100%,1010px);display:flex;flex-direction:column;gap:10px;margin:0 auto}.screenhead,.screenfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--gold);font-weight:750;letter-spacing:.15em;font-size:10px}.screennote{color:#8d97a7}
+.tv-wrap{width:100%;display:grid;place-items:center}.tv{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at center,#152239,#070b13 85%);width:min(100%,calc(54svh * 16 / 9));aspect-ratio:16/9;border:1px solid rgba(224,193,130,.68);border-radius:12px;box-shadow:0 0 0 6px #0a101c,0 0 0 7px rgba(205,171,103,.18),0 28px 65px rgba(0,0,0,.45),inset 0 0 35px rgba(0,0,0,.3)}
+.tv:after{content:"";position:absolute;inset:0;z-index:2;box-shadow:inset 0 0 30px rgba(0,0,0,.23);border-radius:inherit;pointer-events:none}.tv:before{content:"";position:absolute;inset:-18px;z-index:0;background:linear-gradient(145deg,#1c2d48,#0b1425);opacity:.72;pointer-events:none}
+.tv video{position:relative;display:block;width:100%;height:100%;z-index:1;object-fit:contain;background:transparent}.tv video:focus-visible{outline:none}
+.tv[data-portrait-desktop="true"]:before{background:radial-gradient(circle at 50% 50%,#233752,#0a1425 55%,#070d19 100%)}
+.tv-fallback{position:absolute;inset:0;z-index:3;display:none;align-items:center;justify-content:center;gap:12px;flex-direction:column;padding:28px;text-align:center;background:rgba(9,15,28,.9)}.tv-fallback.visible{display:flex}.tv-fallback p{line-height:1.5;color:#d5d2ce;font-size:14px}
+.progress{height:3px;border-radius:4px;background:rgba(218,190,126,.18);overflow:hidden}.progress div{width:100%;height:100%;background:linear-gradient(90deg,#8a6e3e,#e8ce91);transform:scaleX(0);transform-origin:left}
+.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:9px}.btn{border:1px solid var(--line);background:rgba(18,29,48,.92);color:var(--cream);padding:11px 17px;min-height:43px;border-radius:8px;font-size:12px;font-weight:800;letter-spacing:.04em}.btn:hover{border-color:var(--gold);background:#1e2b42}.btn-gold{background:var(--gold);color:#131a27;border-color:var(--gold)}.btn-gold:hover{background:#f1d89d;color:#101522}.state{color:#b7bfd0;text-align:center;margin:1px 0 0;font-size:11px;min-height:14px}
+.countdown{width:min(100%,760px);margin:clamp(21px,3.8vh,40px) auto 0;text-align:center}.count-title{display:flex;justify-content:center;align-items:center;gap:13px;color:var(--gold);font-weight:800;letter-spacing:.27em;font-size:10px;margin:0 0 13px}.count-title:before,.count-title:after{content:"";height:1px;width:42px;background:var(--line)}.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.4vw,16px)}.cell{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(241,216,161,.04),rgba(241,216,161,.009));padding:12px 5px;min-width:0}.num{display:block;font-size:clamp(30px,5vw,60px);font-weight:300;font-variant-numeric:tabular-nums;letter-spacing:-.07em}.unit{display:block;color:#9faab7;font-size:9px;letter-spacing:.11em;font-weight:750;margin-top:5px}.datetime{font-size:14px;color:var(--cream);letter-spacing:.06em;margin:14px 0 0}.bottom{font-size:9px;color:#78859a;letter-spacing:.13em;text-align:center;margin-top:auto;padding:22px 0 0}
+@media(max-width:700px){.site{padding:18px 16px 24px}.header{margin:18px auto 14px}.logo{font-size:clamp(32px,9.6vw,55px)}.eyebrow{font-size:9px;letter-spacing:.24em}.topline{font-size:8px}.screenhead,.screenfoot{font-size:9px;letter-spacing:.11em}.screenhead{flex-direction:column;align-items:center;text-align:center;gap:5px}.tv{aspect-ratio:9/16;width:min(calc(69svh * 9 / 16),100%);max-height:69svh;border-radius:9px;box-shadow:0 0 0 5px #0a101c,0 0 0 6px rgba(205,171,103,.18),0 18px 45px rgba(0,0,0,.4)}.countdown{margin-top:25px}.num{font-size:clamp(30px,9.6vw,51px)}.unit{font-size:8px}.datetime{font-size:13px}.btn{padding:10px 12px}.corner{width:16px;height:16px}.top-left{top:10px;left:10px}.top-right{top:10px;right:10px}.bottom-left{bottom:10px;left:10px}.bottom-right{bottom:10px;right:10px}}
+@media(max-height:720px) and (min-width:701px){.header{margin:8px auto 9px}.logo{font-size:clamp(46px,6vw,83px)}.tv{max-height:49svh}.countdown{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.header{width:min(94%,990px)}.logo{width:100%;display:block;max-width:990px;margin:auto}.logo img{width:100%;height:auto;display:block;object-fit:contain}
+
+/* Broadcast V4 – same approved palette, lighter TV surround and better tap ergonomics */
+.tv{box-shadow:0 0 0 4px #0a101c,0 0 0 5px rgba(205,171,103,.23),0 18px 58px rgba(0,0,0,.47),inset 0 0 20px rgba(0,0,0,.12)}
+.tv:after{box-shadow:inset 0 0 20px rgba(0,0,0,.13)}
+.tv video{background:#101827}
+.screenhead{margin-bottom:1px}
+.progress{height:2px}
+.controls{margin-top:11px;gap:12px}
+.btn{min-height:46px;border-radius:9px;transition:background-color .16s ease,border-color .16s ease,transform .16s ease}
+.btn:active{transform:translateY(1px)}
+.logo img{filter:drop-shadow(0 8px 24px rgba(218,182,100,.08))}
+@media(max-width:700px){
+ .tv{box-shadow:0 0 0 3px #0a101c,0 0 0 4px rgba(205,171,103,.23),0 16px 40px rgba(0,0,0,.42)}
+ .header{margin-top:18px;margin-bottom:12px}
+ .controls{margin-top:10px}
+ .btn{min-height:46px}
+ .bottom{line-height:1.8}
+}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* V5: remove distracting page metadata while keeping dynamic quotes synchronized inside the video. */
+.topline,.screenhead,.screenfoot,.datetime,.bottom{display:none!important}
+.header{margin-top:clamp(18px,3vh,36px);margin-bottom:18px}
+.subline{font-size:clamp(12px,1.35vw,16px);color:#e2c991;letter-spacing:.21em;margin:14px auto 0;font-weight:600}
+.eyebrow{font-size:11px;letter-spacing:.31em}
+.state{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.countdown{margin-top:clamp(24px,4vh,42px)}
+@media(max-width:700px){.header{margin-top:14px;margin-bottom:17px}.subline{font-size:12px;letter-spacing:.18em;margin-top:12px}.eyebrow{font-size:10px;letter-spacing:.17em}.countdown{margin-top:27px}}
+
+
+/* V7: Japanese typographic identity, without changing the approved film. */
+.header{margin-top:clamp(14px,2.5vh,30px);margin-bottom:14px}
+.eyebrow{font-family:"Noto Sans CJK JP","Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:clamp(13px,1.5vw,17px);font-weight:700;letter-spacing:.48em;line-height:1.7;opacity:.9;margin-bottom:12px}
+.brand-kana{font-family:"Noto Serif CJK JP","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:600;font-size:clamp(16px,2vw,23px);letter-spacing:.44em;color:#f1db9d;margin:15px 0 0;text-shadow:0 0 26px rgba(217,188,123,.12)}
+.subline{font-family:"Noto Serif CJK JP","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:600;color:#e1bd77;letter-spacing:.26em;font-size:clamp(17px,1.75vw,22px);line-height:1.5;margin-top:7px;margin-bottom:0}
+.japan-separator{padding:0 .32em;color:#6b8295}
+.broadcast{position:relative;margin-top:3px}
+.broadcast-jp{font-family:"Noto Sans CJK JP","Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;font-weight:650;letter-spacing:.36em;color:#bfa36e;text-align:center;margin:2px 0 10px}
+/* Side inscriptions are editorial flourishes outside the actual video surface. */
+.broadcast::before,.broadcast::after{position:absolute;top:68px;font-family:"Noto Serif CJK JP","Yu Mincho",serif;writing-mode:vertical-rl;letter-spacing:.34em;font-size:14px;color:rgba(217,188,123,.55);pointer-events:none}
+.broadcast::before{content:"極秘放送";left:-30px}
+.broadcast::after{content:"特別映像";right:-30px}
+.count-title{flex-direction:column;gap:5px;line-height:1.4}
+.count-title::before,.count-title::after{display:none}
+.count-title[data-japanese]:before{content:attr(data-japanese);display:block;width:auto;height:auto;background:transparent;font-family:"Noto Serif CJK JP","Yu Mincho",serif;font-size:clamp(15px,1.7vw,20px);font-weight:550;letter-spacing:.33em;color:#e3bd70;margin-bottom:2px}
+.count-title[data-japanese]:after{content:"";display:block;width:48px;height:1px;background:var(--line);margin-top:7px}
+@media(max-width:1080px){.broadcast::before,.broadcast::after{display:none}}
+@media(max-width:700px){
+  .header{margin-top:9px;margin-bottom:12px}
+  .eyebrow{font-size:12px;letter-spacing:.32em;margin-bottom:8px}
+  .brand-kana{font-size:clamp(14px,4.2vw,17px);letter-spacing:.18em;margin-top:10px}
+  .subline{font-size:clamp(15px,4.2vw,18px);letter-spacing:.17em;margin-top:5px}
+  .broadcast-jp{font-size:10px;letter-spacing:.17em;margin:0 0 11px}
+  .count-title[data-japanese]:before{font-size:16px}
+}
