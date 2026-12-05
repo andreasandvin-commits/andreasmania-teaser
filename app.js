@@ -40,4 +40,46 @@
   const prefReduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(!prefReduced){v.play().catch(()=>{fallback.classList.add('visible');status.textContent='Trykk for å starte filmen';});}
   else{status.textContent='Trykk for å se filmen';fallback.classList.add('visible');}
+
+  // The only launch-day addition. Date.parse with a fixed +01:00 offset
+  // makes the transition independent of the visitor's device timezone.
+  const lockdownAt=Date.parse('2026-12-05T16:30:00+01:00');
+  const imperialLayer=$('imperial-lockdown');
+  let lastImperialMode=null;
+  function updateImperialLockdown(){
+    if(!imperialLayer)return;
+    const now=Date.now();
+    const mode=now<lockdownAt?'off':now<target?'censored':'live';
+    if(mode===lastImperialMode)return;
+    lastImperialMode=mode;
+    document.body.classList.toggle('lockdown-active',mode!=='off');
+    document.body.classList.toggle('lockdown-live',mode==='live');
+    imperialLayer.hidden=mode==='off';
+    if(mode==='off')return;
+    // Prevent hidden playback from continuing beneath the blackout.
+    v.pause();v.muted=true;fallback.classList.remove('visible');
+    const changes=mode==='censored'?{
+      crest:'検閲済',kicker:'KEISERLIG SENSUR · 16:30',title:'SENDINGEN ER<br>SENSURERT',
+      description:'Etter ordre fra Andreassama er videre offentliggjøring av opptakene forbudt.',
+      manifesto:'FEM KRIGERE <span>·</span> ÉN KEISER',
+      sub:'Ingen mulighet for tilbaketrekning.',
+      footer:'VIDERE SENDING SUSPENDERT INNTIL KEISERLIG ORDRE'
+    }:{
+      crest:'皇帝命令',kicker:'KEISERLIG TERRITORIUM · 17:00',title:'SENDINGEN<br>ER I GANG',
+      description:'Portene er lukket. Keiseren har overtatt sendingen.',
+      manifesto:'FEM KRIGERE <span>·</span> ÉN KEISER',
+      sub:'Et show ingen har bedt om, men alle skal gjennom.',
+      footer:'VIDERE TILGANG ER BEGRENSET'
+    };
+    $('imperial-crest').textContent=changes.crest;
+    $('imperial-kicker').textContent=changes.kicker;
+    $('imperial-title').innerHTML=changes.title;
+    $('imperial-description').textContent=changes.description;
+    $('imperial-manifesto').innerHTML=changes.manifesto;
+    $('imperial-manifesto-sub').textContent=changes.sub;
+    $('imperial-footer').textContent=changes.footer;
+  }
+  updateImperialLockdown();
+  window.setInterval(updateImperialLockdown,10000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateImperialLockdown();});
 })();
