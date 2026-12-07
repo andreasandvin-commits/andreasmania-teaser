@@ -1,24 +1,182 @@
-<!DOCTYPE html>
-<html lang="no"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#080f1d" name="theme-color"/><meta content="noindex,nofollow,noarchive" name="robots"/><meta content="ANDREASMANIA · ラクフィスク 二〇二六年 · 極秘放送" name="description"/><meta content="website" property="og:type"/><meta content="ANDREASMANIA – Rakfisk 2026" property="og:title"/><meta content="ラクフィスク 二〇二六年 · 極秘放送" property="og:description"/><meta content="https://andreasmania.no/og-preview-03.jpg" property="og:image"/><title>ANDREASMANIA · 極秘放送</title><link href="favicon.svg" rel="icon" type="image/svg+xml"/><link href="styles.css?v=imperial-20261205" rel="stylesheet"/><script defer="" src="config.js"></script><script defer="" src="app.js?v=imperial-20261205"></script></head><body>
-<div aria-hidden="true" class="ambient"></div><div class="corner top-left"></div><div class="corner top-right"></div><div class="corner bottom-left"></div><div class="corner bottom-right"></div>
-<div class="site"><header class="header"><p class="eyebrow" lang="ja">極秘放送</p><h1 class="logo"><img alt="ANDREASMANIA" src="assets/brand-logo.png"/></h1><p aria-label="Andreasmania på japansk" class="brand-kana" lang="ja">アンドレアスマニア</p><p class="subline" lang="ja">ラクフィスク<span aria-hidden="true" class="japan-separator">・</span>二〇二六年</p></header>
-<main class="broadcast"><p aria-hidden="true" class="broadcast-jp" lang="ja">特別放送　　｜　　極秘映像</p>
-<div class="tv-wrap"><div class="tv" data-portrait-desktop="false" id="tv"><video aria-label="Andreasmania teaserfilm: INGEN VEI TILBAKE" autoplay="" id="teaser-video" muted="" playsinline="" poster="assets/poster-03-mobile.jpg" preload="metadata" webkit-playsinline=""></video><div class="tv-fallback" id="tv-fallback"><p>Trykk for å se teaserfilmen</p><button class="btn btn-gold" id="fallback-play" type="button">▶ Spill av filmen</button></div><div class="imperial-lockdown" id="imperial-lockdown" hidden aria-live="polite" aria-atomic="true">
-  <div class="imperial-frame">
-    <div class="imperial-topline"><span class="imperial-sigil" lang="ja">極秘</span><span>ANDREASMANIA · KEISERLIG DIREKTIV</span><span class="imperial-signal">●</span></div>
-    <div class="imperial-center">
-      <div class="imperial-crest" id="imperial-crest" lang="ja">検閲済</div>
-      <p class="imperial-kicker" id="imperial-kicker">BEGRENSET TILGANG</p>
-      <h2 class="imperial-title" id="imperial-title">SENDINGEN ER<br>SENSURERT</h2>
-      <div class="imperial-hairline" aria-hidden="true"></div>
-      <p class="imperial-description" id="imperial-description">Etter ordre fra Andreassama er videre offentliggjøring av opptakene forbudt.</p>
-      <div class="imperial-blackout" aria-hidden="true"><span></span><span></span><span></span></div>
-      <p class="imperial-manifesto" id="imperial-manifesto">FEM KRIGERE <span>·</span> ÉN KEISER</p>
-      <p class="imperial-manifesto-sub" id="imperial-manifesto-sub">Ingen mulighet for tilbaketrekning.</p>
-    </div>
-    <div class="imperial-bottomline"><span id="imperial-footer">VIDERE SENDING SUSPENDERT INNTIL KEISERLIG ORDRE</span><span class="imperial-bottom-jp" lang="ja">極秘放送</span></div>
-  </div>
-</div></div></div>
-<div aria-hidden="true" class="progress"><div id="bar"></div></div>
-<div class="controls"><button class="btn btn-gold" id="sound" type="button">▶ SE MED LYD</button><button class="btn" id="replay" type="button">↻ SPILL IGJEN</button></div><p aria-live="polite" class="state" id="state">Film starter lydløst. Trykk «Se med lyd» for å høre den.</p></main>
-<section aria-label="Nedtelling til Andreasmania" class="countdown"><p class="count-title" data-japanese="開幕まで" id="count-title">TID TIL ANDREASMANIA</p><div class="timer"><div class="cell"><span class="num" id="days">--</span><span class="unit">DAGER</span></div><div class="cell"><span class="num" id="hours">--</span><span class="unit">TIMER</span></div><div class="cell"><span class="num" id="minutes">--</span><span class="unit">MINUTTER</span></div><div class="cell"><span class="num" id="seconds">--</span><span class="unit">SEKUNDER</span></div></div></section></div></body></html>
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111e">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="Andreasmania 2026 – Keiserens offisielle etterrapport. Resultater, æresbevisninger og avhørsarkivet.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ANDREASMANIA 2026 – THE AFTERMATH">
+  <meta property="og:description" content="Showet er over. Verdigheten er ikke gjenfunnet. Keiserens arkiv er åpnet.">
+  <meta property="og:image" content="https://andreasmania.no/og-preview-03.jpg">
+  <title>ANDREASMANIA 2026 · THE AFTERMATH</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=aftermath-20261207-v4-typo">
+  <script src="app.js?v=aftermath-20261207-v3-report" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="top-rule" aria-hidden="true"></div>
+  <header class="site-header" id="topp">
+    <a href="#topp" class="brand" aria-label="Andreasmania 2026 – til toppen">
+      <img id="brand-image" src="assets/aftershow/andreasmania-original.png" alt="ANDREASMANIA" onload="this.nextElementSibling.hidden=true" onerror="this.hidden=true;this.nextElementSibling.hidden=false" />
+      <span class="brand-fallback" hidden>ANDREASMANIA</span>
+      <small>帝国記録局 · IMPERIAL ARCHIVES</small>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="#resultater">RESULTATER</a>
+      <a href="#spill">ARENAER</a><a href="#etterrapport">SLUTTRAPPORT</a><a href="#avhor">AVHØR</a>
+      <a href="#arkiv">FILMARKIV</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="status-line"><span class="pulse-dot" aria-hidden="true"></span> SENDING AVSLUTTET · ARKIVET ÅPNET · 05.12.2026</div>
+        <p class="jp-eyebrow" lang="ja">機密解除 · 事後報告</p>
+        <h1 id="hero-title">SHOWET ER OVER.<br><em>VERDIGHETEN ER IKKE GJENFUNNET.</em></h1>
+        <p class="hero-lead">Seks krigere. Én keiser. Et gameshow ingen hadde bedt om, men alle måtte gjennom.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#avhor"><span aria-hidden="true">⌁</span> ÅPNE AVHØRSARKIVET</a>
+          <a class="btn btn-quiet" href="#resultater">SE RESULTATENE <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-verdict" aria-label="Offisiell keiserlig sluttrapport">
+        <div class="verdict-top"><span>ANDREASMANIA / 001</span><span class="tiny-square" aria-hidden="true"></span><span>機密解除</span></div>
+        <div class="verdict-inner">
+          <span class="seal-label">IMPERIAL FINAL REPORT</span>
+          <div class="seal-ring" aria-hidden="true"><span>完了</span><small>OFFISIELT<br>AVSLUTTET</small></div>
+          <strong>ARRANGEMENTET FANT STED.</strong>
+          <p>Ingen har foreløpig tatt ansvar.</p>
+        </div>
+        <div class="verdict-bottom"><span>UTSTEDT AV ANDREASSAMA</span><span>2026 / 12 / 05</span></div>
+      </aside>
+    </section>
+
+    <div class="marquee" aria-label="Keiserlig arkivmelding"><div class="marquee-track" aria-hidden="true">極秘解除 &nbsp;·&nbsp; KEISERLIG PROTOKOLL &nbsp;·&nbsp; INGEN ANKERETT &nbsp;·&nbsp; ANDREASMANIA 2026 &nbsp;·&nbsp; 極秘解除 &nbsp;·&nbsp; KEISERLIG PROTOKOLL &nbsp;·&nbsp; INGEN ANKERETT &nbsp;·&nbsp; ANDREASMANIA 2026 &nbsp;·&nbsp;</div></div>
+
+    <section class="section container" id="resultater" aria-labelledby="results-title">
+      <div class="section-heading">
+        <div><p class="section-kicker"><span>01</span> · OFFISIELL SLUTTPROTOKOLL</p><h2 id="results-title">EN MESTER.<br><em>FEM TAPERE.</em></h2></div>
+        <div class="heading-note">Resultatene er endelige.<br>Keiserens avgjørelser kan ikke påklages.</div>
+      </div>
+      <div class="results-wrap">
+        <div class="champion">
+          <div class="champion-header"><span>優勝者 · OFFISIELL VINNER</span><span>RANK / 01</span></div>
+          <div class="champion-body">
+            <span class="champion-star" aria-hidden="true">✦</span>
+            <div class="champion-portrait"><img src="assets/aftershow/magnus.webp" alt="Originalfigur av Magnus-san" loading="lazy" /><span class="champion-medal" aria-hidden="true">I</span></div>
+            <div><p class="champion-label">KEISERLIG BEKREFTET</p><h3>MAGNUS<span>-SAN</span></h3><p>Vinner av Andreasmania 2026. Resultatet står. Keiseren nekter ytterligere kommentarer.</p></div>
+          </div>
+          <div class="champion-footer"><span>NO. 001 / THE CHAMPION</span><span>不服申立不可 · INGEN ANKERETT</span></div>
+        </div>
+        <div class="ranking" aria-label="Sluttresultat">
+          <div class="rank-row"><span class="rank-no">02</span><img class="rank-figure" src="assets/aftershow/simen.webp" alt="" loading="lazy" /><span class="rank-name">SIMEN-SAN</span><span class="rank-meta">DELT 2. PLASS</span><span class="rank-mark">＝</span></div>
+          <div class="rank-row"><span class="rank-no">02</span><img class="rank-figure" src="assets/aftershow/stian.webp" alt="" loading="lazy" /><span class="rank-name">STIAN-SAN</span><span class="rank-meta">DELT 2. PLASS</span><span class="rank-mark">＝</span></div>
+          <div class="rank-row"><span class="rank-no">04</span><img class="rank-figure" src="assets/aftershow/lars_even.webp" alt="" loading="lazy" /><span class="rank-name">LARS EVEN-SAN</span><span class="rank-meta">4. PLASS</span><span class="rank-mark">↘</span></div>
+          <div class="rank-row"><span class="rank-no">05</span><img class="rank-figure" src="assets/aftershow/andre.webp" alt="" loading="lazy" /><span class="rank-name">ANDRÉ-SAN</span><span class="rank-meta">5. PLASS</span><span class="rank-mark">↘</span></div>
+          <div class="rank-row"><span class="rank-no">06</span><img class="rank-figure" src="assets/aftershow/duy.webp" alt="" loading="lazy" /><span class="rank-name">DUY-SAN</span><span class="rank-meta">6. PLASS</span><span class="rank-mark">♪</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container awards-section" aria-labelledby="awards-title">
+      <div class="section-heading"><div><p class="section-kicker"><span>02</span> · ÆRESBEVISNINGER OG SKADERAPPORT</p><h2 id="awards-title">KEISERENS<br><em>SPESIALPRISER.</em></h2></div></div>
+      <div class="award-grid">
+        <article class="award-card"><span class="award-symbol">♪</span><span class="award-index">A / 01</span><h3>BESTE SANGER</h3><strong>DUY-SAN</strong><p>Sangprestasjonen ble høyere vurdert enn sluttplasseringen.</p></article>
+        <article class="award-card"><span class="award-symbol">◇</span><span class="award-index">A / 02</span><h3>SMAKSTESTENS MESTER</h3><strong>SIMEN-SAN</strong><p>Best i smaking. Keiseren hevder dette var fullstendig forventet.</p></article>
+        <article class="award-card"><span class="award-symbol">!</span><span class="award-index">A / 03</span><h3>HARDESTE STRAFF</h3><strong>LARS EVEN-SAN</strong><p>En slap med et lydnivå som kvalifiserte til egen protokoll.</p></article>
+        <article class="award-card"><span class="award-symbol">✂</span><span class="award-index">A / 04</span><h3>HÅRREGNSKAPET</h3><strong>STIAN-SAN</strong><p>Forlot arrangementet med mindre hår på både legger og bryst.</p></article>
+      </div>
+    </section>
+
+
+    <section class="section container games-section" id="spill" aria-labelledby="games-title">
+      <div class="section-heading"><div><p class="section-kicker"><span>03</span> · DET OFFISIELLE KONKURRANSEARKIVET</p><h2 id="games-title">SEKS ARENAER.<br><em>NULL NÅDE.</em></h2></div><div class="heading-note">Godkjente originallogoer fra showets<br>tre digitale og tre fysiske øvelser.</div></div>
+      <div class="games-grid" aria-label="Kveldens konkurranser">
+        <article class="game-card"><span>DIGITAL / 01</span><img src="assets/aftershow/ninja-dash.webp" alt="Original logo: Ninja Dash" loading="lazy" /></article>
+        <article class="game-card"><span>DIGITAL / 02</span><img src="assets/aftershow/disaster-arena.webp" alt="Original logo: Disaster Arena" loading="lazy" /></article>
+        <article class="game-card"><span>DIGITAL / 03</span><img src="assets/aftershow/tokyo-panic.webp" alt="Original logo: Tokyo Panic" loading="lazy" /></article>
+        <article class="game-card"><span>FYSISK / 01</span><img src="assets/aftershow/omakase.webp" alt="Original logo: Omakase Nightmare" loading="lazy" /></article>
+        <article class="game-card"><span>FYSISK / 02</span><img src="assets/aftershow/smakstest.webp" alt="Original logo: Keiserens Smakstest" loading="lazy" /></article>
+        <article class="game-card"><span>FYSISK / 03</span><img src="assets/aftershow/silent-library.webp" alt="Original logo: Silent Library – Keiserens straff" loading="lazy" /></article>
+      </div>
+    </section>
+
+
+    <section class="section container report-section" id="etterrapport" aria-labelledby="report-title">
+      <div class="section-heading">
+        <div><p class="section-kicker"><span>04</span> · KEISERLIG SLUTTRAPPORT</p><h2 id="report-title">OPPDRAGET<br><em>BLE FULLFØRT.</em></h2></div>
+        <div class="heading-note">Samtlige programposter gjennomført.<br>Tidsplanen er meldt savnet.</div>
+      </div>
+      <div class="report-grid">
+        <article class="report-main">
+          <div class="report-top"><span>宮廷監査 · KEISERLIG EVALUERING</span><strong>STATUS: FULLFØRT</strong></div>
+          <div class="report-big">ET PROGRAM MED<br>STØRRE AMBISJONER<br>ENN TIDSFORSTÅELSE.</div>
+          <p>Keiseren kan med betydelig selvtilfredshet bekrefte at det mildt sagt ambisiøse programmet ble gjennomført <strong>med stil</strong>. Alle konkurranser, innslag og seremonier fant faktisk sted.</p>
+          <p>Det tok riktignok så lang tid at den opprinnelige kjøreplanen etter hvert måtte regnes som et historisk dokument. Mot slutten var det uklart om vi fortsatt var på rakfisklag, eller hadde gått inn i neste regnskapsår.</p>
+          <div class="report-seal"><span>✓</span> OPPDRAG FULLFØRT · TIDSFRIST ELEGANT IGNORERT</div>
+        </article>
+        <article class="report-silent">
+          <div class="report-silent-art"><img src="assets/aftershow/silent-library.webp" alt="Original, godkjent Silent Library-logo" loading="lazy"></div>
+          <span class="report-caption">SPESIELL HEDER · ALLE DELTAKERE</span>
+          <h3>SILENT LIBRARY.<br><em>UROVEKKENDE HØYT NIVÅ.</em></h3>
+          <p>Samtlige seks deltakere hadde gjort en helt vanvittig jobb med sine egne innslag. Kreativiteten, forberedelsene og viljen til å ydmyke seg selv og andre var langt over det keiserlige minstekravet.</p>
+          <p>At så mye innsats ble lagt i noe så fullstendig meningsløst, gjør keiseren oppriktig rørt. Og en smule bekymret.</p>
+          <span class="report-signature">ANDREASSAMA · PERSONLIG GODKJENT</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section interrogation-section" id="avhor" aria-labelledby="interrogation-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker"><span>05</span> · IMPERIAL INTERROGATION TERMINAL</p><h2 id="interrogation-title">AVHØR<br><em>DE MISTENKTE.</em></h2></div><div class="heading-note">Velg en deltaker. Frigi bevisene.<br>Motstå fristelsen til å anke.</div></div>
+        <div class="terminal-shell">
+          <div class="terminal-topbar"><div><i aria-hidden="true"></i><span>ANDREASSAMA / FORENSIC UNIT</span></div><span>PROTOCOL 05.12.26 · ONLINE</span></div>
+          <div class="terminal-content">
+            <div class="suspect-list"><p class="terminal-label">VELG EN SAKSMAPPE</p>
+              <div class="suspect-grid" role="group" aria-label="Velg deltaker">
+                <button class="suspect" data-person="magnus" type="button"><span class="suspect-id">CASE 001</span><img class="suspect-portrait" src="assets/aftershow/magnus.webp" alt="" loading="lazy" /><strong>MAGNUS</strong><small>RANG 01</small></button>
+                <button class="suspect" data-person="simen" type="button"><span class="suspect-id">CASE 002</span><img class="suspect-portrait" src="assets/aftershow/simen.webp" alt="" loading="lazy" /><strong>SIMEN</strong><small>RANG 02=</small></button>
+                <button class="suspect" data-person="stian" type="button"><span class="suspect-id">CASE 003</span><img class="suspect-portrait" src="assets/aftershow/stian.webp" alt="" loading="lazy" /><strong>STIAN</strong><small>RANG 02=</small></button>
+                <button class="suspect" data-person="lars" type="button"><span class="suspect-id">CASE 004</span><img class="suspect-portrait" src="assets/aftershow/lars_even.webp" alt="" loading="lazy" /><strong>LARS EVEN</strong><small>RANG 04</small></button>
+                <button class="suspect" data-person="andre" type="button"><span class="suspect-id">CASE 005</span><img class="suspect-portrait" src="assets/aftershow/andre.webp" alt="" loading="lazy" /><strong>ANDRÉ</strong><small>RANG 05</small></button>
+                <button class="suspect" data-person="duy" type="button"><span class="suspect-id">CASE 006</span><img class="suspect-portrait" src="assets/aftershow/duy.webp" alt="" loading="lazy" /><strong>DUY</strong><small>RANG 06</small></button>
+              </div>
+              <div class="terminal-stamp" aria-hidden="true"><span>極秘</span><small>IMPERIAL EYES ONLY</small></div>
+            </div>
+            <div class="case-display" id="case-display" aria-live="polite" aria-atomic="false">
+              <div class="case-head"><span id="case-id">SAKSMAPPE / 001</span><span class="case-status" id="case-status">KLAR TIL AVHØR</span></div>
+              <div class="case-profile"><div class="case-portrait-frame"><img id="case-portrait" src="assets/aftershow/magnus.webp" alt="Originalfigur av Magnus-san" /></div><div><p id="case-designation">SUBJEKT / CHAMPION</p><h3 id="case-name">MAGNUS-SAN</h3><span class="case-rank" id="case-rank">OFFISIELL PLASSERING: 1</span></div></div>
+              <div class="evidence-area" id="evidence-area"><div class="evidence-empty" id="evidence-empty"><span>◈</span><strong>SAKSMAPPEN ER FORSEGLET</strong><p>Keiserens etterforskere venter på klarsignal.</p></div><ol id="evidence-list" class="evidence-list" hidden></ol><div class="judgement" id="judgement" hidden><span>最終判決 · ENDELIG DOM</span><strong id="judgement-text"></strong></div></div>
+              <div class="terminal-controls"><button type="button" class="btn btn-primary" id="interrogate">FRIGI FØRSTE BEVIS <span aria-hidden="true">→</span></button><button type="button" class="text-btn" id="reset-case">LUKK SAKSMAPPE ↺</button></div>
+              <p class="terminal-disclaimer">Denne terminalen benytter utelukkende lokal keiserlig logikk. Ingen data sendes eller lagres.</p>
+            </div>
+          </div>
+        </div>
+        <div class="pardon-panel"><div><span class="section-kicker">EKSTRA PROSEDYRE / 07</span><h3>SØK OM KEISERLIG BENÅDNING</h3><p>Det er åpnet for formelle klager. Det betyr ikke at noen blir lest.</p></div><div class="pardon-action"><button type="button" class="btn btn-outline" id="pardon-button">SEND ANKE <span aria-hidden="true">↗</span></button><p id="pardon-result" role="status" aria-live="polite"></p></div></div>
+      </div>
+    </section>
+
+    <section class="section container film-section" id="arkiv" aria-labelledby="archive-title">
+      <div class="section-heading"><div><p class="section-kicker"><span>06</span> · DECLASSIFIED BROADCASTS</p><h2 id="archive-title">FILMENE<br><em>OVERLEVDE.</em></h2></div><div class="heading-note">Originale teaseropptak fra opptakten.<br>Lyd starter bare etter at du trykker.</div></div>
+      <div class="film-grid">
+        <article class="film-card"><div class="film-poster" style="--poster:url('assets/poster-03-desktop.jpg')"><span>DEKLASSIFISERT / 03</span><button type="button" class="play-film" data-film="3" aria-label="Spill av film 3">▶</button></div><div class="film-details"><span>05.12.2026 · FINAL TRANSMISSION</span><h3>INGEN VEI TILBAKE</h3><p>Den siste advarselen før keiseren tok over.</p></div></article>
+        <article class="film-card"><div class="film-poster" style="--poster:url('assets/poster-02-desktop.jpg')"><span>DEKLASSIFISERT / 02</span><button type="button" class="play-film" data-film="2" aria-label="Spill av film 2">▶</button></div><div class="film-details"><span>TRANSMISSION / 02</span><h3>HAN ER IKKE ALENE</h3><p>Arkivmateriale fra før portene ble stengt.</p></div></article>
+      </div>
+      <p class="archive-note">Resten av arkivet er fortsatt klassifisert. Filmfilene er de opprinnelige publiserte opptakene.</p>
+    </section>
+
+    <section class="outro container"><div class="outro-emperor-panel"><img class="outro-emperor" src="assets/aftershow/andreas.webp" alt="Originalfigur av Andreassama i keiserlig drakt" loading="lazy" /></div><div class="outro-copy"><span lang="ja">皇帝は退位していない</span><h2>KEISEREN HAR<br><em>IKKE ABDISERT.</em></h2><p>Det er foreløpig ikke kunngjort noe nytt arrangement.<br>Keiseren forbeholder seg retten til å ombestemme seg.</p><span class="outro-signature">ANDREASSAMA · KEISERLIG STEMPEL</span></div></section>
+  </main>
+
+  <footer class="footer container"><img class="footer-logo" src="assets/aftershow/andreasmania-original.png" alt="ANDREASMANIA" loading="lazy" /><span>© ANDREASMANIA 2026 · KEISERLIG SLUTTRAPPORT</span><a href="#topp">TILBAKE TIL TOPPEN ↑</a></footer>
+
+  <dialog id="film-dialog" aria-label="Arkivfilm"><button type="button" class="dialog-close" id="close-film" aria-label="Lukk film">×</button><h2 id="film-dialog-title">ARKIVFILM</h2><video id="archive-video" controls playsinline preload="none"></video></dialog>
+</body>
+</html>
